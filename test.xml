@@ -1,0 +1,142 @@
+<classroom>
+    <student id="S001">
+        <studentname>
+            <name> precious</name>
+        </studentname>
+        <lastname> 
+            <name>bisola</name>
+        </lastname>
+        <seatnumber>
+            <number>23</number>
+        </seatnumber>
+        <age>12</age>
+        <date_of_birth>25/10/2009</date_of_birth>
+        
+    </student>
+    
+    <student id="S002">
+        <studentname>
+            <name> fortune</name>
+        </studentname>
+        <lastname> 
+            <name>Ahmed</name>
+        </lastname>
+        <seatnumber>
+            <number>13</number>
+        </seatnumber>
+        <age>12</age>
+        <date_of_birth>18/03/2009</date_of_birth>
+    </student>
+    
+    <student id="S003">
+        <studentname>
+            <name> mouktar</name>
+        </studentname>
+        <lastname> 
+            <name>sadiq</name>
+        </lastname>
+        <seatnumber>
+            <number>4</number>
+        </seatnumber>
+        <age>15</age>
+        <date_of_birth>24/09/2002</date_of_birth>
+    </student>
+    
+    <student id="S004">
+        <studentname>
+            <name> stanley</name>
+        </studentname>
+        <lastname> 
+            <name>ebuka</name>
+        </lastname>
+        <seatnumber>
+            <number>19</number>
+        </seatnumber>
+        <age>13</age>
+        <date_of_birth>23/06/2005</date_of_birth>
+    </student>
+    
+    <student id="S005">
+        <studentname>
+            <name> nathan</name>
+        </studentname>
+        <lastname> 
+            <name>chukuwu</name>
+        </lastname>
+        <seatnumber>
+            <number>45</number>
+        </seatnumber>
+        <age>18</age>
+        <date_of_birth>24/06/2010</date_of_birth>
+    </student>
+    
+    <student id="S006">
+        <studentname>
+            <name> mouktar</name>
+        </studentname>
+        <lastname> 
+            <name>sadiq</name>
+        </lastname>
+        <seatnumber>
+            <number>4</number>
+        </seatnumber>
+        <age>15</age>
+        <date_of_birth>24/09/2002</date_of_birth>
+    </student>
+    
+    <student id="S007">
+        <studentname>
+            <name> prince</name>
+        </studentname>
+        <lastname> 
+            <name>bola</name>
+        </lastname>
+        <seatnumber>
+            <number>20</number>
+        </seatnumber>
+        <age>14</age>
+        <date_of_birth>1/09/2003</date_of_birth>
+    </student>
+    
+    <student id="S008">
+        <studentname>
+            <name> hope</name>
+        </studentname>
+        <lastname> 
+            <name>james</name>
+        </lastname>
+        <seatnumber>
+            <number>34</number>
+        </seatnumber>
+        <age>16</age>
+        <date_of_birth>13/09/2004</date_of_birth>
+    </student>
+    
+    <student id="S009">
+        <studentname>
+            <name> mouktar</name>
+        </studentname>
+        <lastname> 
+            <name>sadiq</name>
+        </lastname>
+        <seatnumber>
+            <number>4</number>
+        </seatnumber>
+        <age>15</age>
+        <date_of_birth>24/09/2002</date_of_birth>
+    </student>
+    
+    <student id="S010">
+        <studentname>
+            <name> david</name>
+        </studentname>
+        <lastname> 
+            <name>ajibloa</name>
+        </lastname>
+        <seatnumber>
+            <number>46</number>
+        </seatnumber>
+        <age>17</age>
+        <date_of_birth>24/08/2008</date_of_birth>
+    </student>
+</classroom>

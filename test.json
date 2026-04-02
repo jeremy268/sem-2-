@@ -1,0 +1,95 @@
+{
+  "shop": "Abuja deals",
+  "products": [
+    {
+      "id": "P001",
+      "name": "Samsung Galaxy A15",
+      "category": "Electronics",
+      "price": 145000,
+      "currency": "NGN",
+      "stock": 23,
+      "description": "6.5-inch smartphone, 128GB storage, 5000mAh battery"
+    },
+    {
+      "id": "P002",
+      "name": "Nike Air Force 1 Sneakers",
+      "category": "Fashion",
+      "price": 28500,
+      "currency": "NGN",
+      "stock": 45,
+      "description": "Unisex white sneakers, size 42-45 available"
+    },
+    {
+      "id": "P003",
+      "name": "5kg Bag of Long Grain Rice",
+      "category": "Groceries",
+      "price": 7500,
+      "currency": "NGN",
+      "stock": 120,
+      "description": "Premium quality Nigerian rice"
+    },
+    {
+      "id": "P004",
+      "name": "Wireless Bluetooth Headphones",
+      "category": "Electronics",
+      "price": 18500,
+      "currency": "NGN",
+      "stock": 67,
+      "description": "Noise-cancelling, 30-hour battery life"
+    },
+    {
+      "id": "P005",
+      "name": "Men's Slim Fit Jeans",
+      "category": "Fashion",
+      "price": 9500,
+      "currency": "NGN",
+      "stock": 34,
+      "description": "Dark blue denim, sizes 30-38"
+    },
+    {
+      "id": "P006",
+      "name": "Peak Evaporated Milk 400g",
+      "category": "Groceries",
+      "price": 1200,
+      "currency": "NGN",
+      "stock": 200,
+      "description": "Tinned milk for tea and cooking"
+    },
+    {
+      "id": "P007",
+      "name": "Apple MacBook Air M2 (256GB)",
+      "category": "Electronics",
+      "price": 850000,
+      "currency": "NGN",
+      "stock": 8,
+      "description": "13-inch laptop, 8GB RAM, latest model"
+    },
+    {
+      "id": "P008",
+      "name": "Luxury Bar Soap Pack (6pcs)",
+      "category": "Household",
+      "price": 3200,
+      "currency": "NGN",
+      "stock": 89,
+      "description": "Assorted fragrances, 125g each"
+    },
+    {
+      "id": "P009",
+      "name": "Women's Ankara Gown",
+      "category": "Fashion",
+      "price": 12500,
+      "currency": "NGN",
+      "stock": 52,
+      "description": "Beautiful Nigerian print dress, one size fits most"
+    },
+    {
+      "id": "P010",
+      "name": "Indomie Instant Noodles (12 packs)",
+      "category": "Groceries",
+      "price": 2800,
+      "currency": "NGN",
+      "stock": 150,
+      "description": "Chicken flavor, ready in 3 minutes"
+    }
+  ]
+}
